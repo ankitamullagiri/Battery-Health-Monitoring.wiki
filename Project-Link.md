@@ -1,2 +1,0 @@
-Dataset: https://drive.google.com/drive/folders/1Vez0QuTSkN-Q7IzaUZVQHro3xHHQDDSB?usp=sharing
-Collab notebook link: https://colab.research.google.com/drive/1GYRfbblQf9iWWrN9n76iivSktQrHXMLk?usp=sharing
